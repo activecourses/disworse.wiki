@@ -3,6 +3,6 @@
 - [Technical Decisions](https://github.com/activecourses/disworse/wiki/Technical-Decisions)
   - [Usage of Drizzle-Nest](https://github.com/activecourses/disworse/wiki/Usage-of-Drizzle%E2%80%90Nest)
   - [ERD Decisions](https://github.com/activecourses/disworse/wiki/ERD-Decisions)
-    - child of child?
+    - [About Messages Table](https://github.com/activecourses/disworse/wiki/About-Messages-Table)
 - test
 
