@@ -4,5 +4,6 @@
   - [Usage of Drizzle-Nest](https://github.com/activecourses/disworse/wiki/Usage-of-Drizzle%E2%80%90Nest)
   - [ERD Decisions](https://github.com/activecourses/disworse/wiki/ERD-Decisions)
     - [About Messages Table](https://github.com/activecourses/disworse/wiki/About-Messages-Table)
+      - child of child of child?
 - test
 
