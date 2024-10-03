@@ -7,5 +7,6 @@
 1. Getting Started
 2. [Technical Decisions](https://github.com/activecourses/disworse/wiki/Technical-Decisions)
 
-# Sources
-1. ...
+# The Team
+1. (TODO)
+
