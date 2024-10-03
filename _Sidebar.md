@@ -1,4 +1,4 @@
-- Getting Started
-- Technical Decisions
-  - Test child?
+1. Getting Started
+2. Technical Decisions
+  1. Test child?
 
