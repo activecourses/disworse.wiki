@@ -1,5 +1,5 @@
 - [Home](https://github.com/activecourses/disworse/wiki)
-- Getting Started
+- [Getting Started](https://github.com/activecourses/disworse/wiki/Getting-Started)
 - [Technical Decisions](https://github.com/activecourses/disworse/wiki/Technical-Decisions)
   - [Usage of Drizzle-Nest](https://github.com/activecourses/disworse/wiki/Usage-of-Drizzle%E2%80%90Nest)
   - [ERD Decisions](https://github.com/activecourses/disworse/wiki/ERD-Decisions)
