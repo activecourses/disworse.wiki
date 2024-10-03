@@ -1,0 +1,2 @@
+# Explanation
+We use [NestJS](https://nestjs.com/) for our backend, NestJS integrates well with some [ORMs](https://docs.nestjs.com/techniques/database). We use [Drizzle](https://orm.drizzle.team/) as an ORM for Disworse. NestJS does not have an official integration with Drizzle. There's a [3rd party package](https://github.com/knaadh/nestjs-drizzle) that does that job, which was used at first by @bassiounix. @G0maa preferred to use the integration method used in [this](https://wanago.io/2024/05/20/api-nestjs-drizzle-orm-postgresql/) tutorial.
