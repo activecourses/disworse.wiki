@@ -1,5 +1,6 @@
+- [Home](https://github.com/activecourses/disworse/wiki)
 - Getting Started
 - Technical Decisions
-  - Test child?
+  - [Usage of Drizzle-Nest](https://github.com/activecourses/disworse/wiki/Usage-of-Drizzle%E2%80%90Nest)
 - test
 
